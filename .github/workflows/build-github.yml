@@ -15,7 +15,8 @@ permissions:
 jobs:
   build:
     name: IPA para iOS
-    runs-on: macos-26
+    # Intel: tambem gratuita em repositorio publico; as ARM estavam sem vaga.
+    runs-on: macos-26-intel
     timeout-minutes: 90
 
     steps:
